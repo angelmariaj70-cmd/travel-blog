@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel</title>
+ 
+  <link rel="icon" href="data:image/jpeg;base64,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">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Lobster&family=Manrope:wght@200..800&family=Playwrite+NO:wght@100..400&family=Roboto+Slab:wght@100..900&family=Science+Gothic:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"></head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<body>
+  <style>
+    .nav-item{
+       font-family: "Tinos", serif;
+    }
+    p  {
+  font-family: "Libre Baskerville";
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.hey{
+  background-color:rgb(76, 88, 91);
+}
+.para{
+  font-family: "Libre Baskerville"; 
+}
+.italy{
+  font-family:"Libre Baskerville" ;
+}
+h3{
+  font-family: "Libre Baskerville";
+}
+header{
+  background-color: rgb(235, 244, 221);
+}
+.nav-item{
+  color: aliceblue;
+}
+/* RESPONSIVE FIXES – NO HTML CHANGES */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+
+  .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .row-cols-4 > .col,
+  .row-cols-5 > .col,
+  .row-cols-3 > .col,
+  .row-cols-2 > .col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  h1, h2, h3 {
+    text-align: center;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .hey img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Tablets */
+@media (min-width: 577px) and (max-width: 992px) {
+
+  .row-cols-4 > .col,
+  .row-cols-5 > .col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .row-cols-3 > .col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+  /* FORCE NAVBAR CONTENT TO SHOW ON MOBILE – NO HTML CHANGES */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    display: block !important;
+  }
+}
+}
+/* ========= MAKE ALL IMAGES SAME SIZE ========= */
+
+/* Destination images */
+.row-cols-4 img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Latest section images */
+section .row-cols-4 img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Central America section images */
+.row-cols-3 img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Instagram images */
+.row-cols-5 img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Italy section big image */
+.hey img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+/* Hero top image */
+body > div img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+/* Greek island hero image */
+.position-relative img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+/* ========= RESPONSIVE FIXES ========= */
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  .row-cols-4 img,
+  .row-cols-3 img,
+  .row-cols-5 img {
+    height: 200px;
+  }
+
+  .hey img,
+  .position-relative img,
+  body > div img {
+    height: 300px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+
+  .row-cols-4 img,
+  .row-cols-3 img {
+    height: 250px;
+  }
+
+  .row-cols-5 img {
+    height: 180px;
+  }
+}
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='black' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+  </style>
+  <header class="sticky-top">
+  <nav class="navbar navbar-expand-lg -subtle p-2 text-dark ">
+  <div class="container-fluid text-dark">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <span class="navbar-toggler-icon"></span>
+</button>
+    <div class="collapse navbar-collapse " id="navbarNav">
+      <ul class="navbar-nav ">
+        <li class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./blog.html">Places</a>
+        </li>
+      </ul>
+      <h1 class="mx-5" style="font-family: Playwrite NO, cursive">Along The Narrow Path</h1>
+    </div><i class="fa-brands fa-facebook"></i><i class="fa-brands fa-square-instagram mx-2"></i><i class="fa-brands fa-youtube"></i>
+  </div>
+</nav>
+
+  </header>
+  <div>
+    <img src="https://images.pexels.com/photos/35116150/pexels-photo-35116150.jpeg" class="image-fluid" height="600px" width="100%" alt="..."><div class="text-center m-5" ><h3 style="font-family: Satisfy, cursive ";>Hello Traveller</h3>
+    <p >Welcome to your gateway to unforgettable journeys.  
+    From sun-kissed islands and hidden mountain trails to bustling city streets and timeless cultural treasures,  
+    we bring you personally curated guides to the world’s most beautiful places, secret corners, and classic experiences.  
+    Let your next adventure begin here</p></div>
+  </section>
+  <section>
+    <div class="row row-cols-4 mx-2">
+      <div class="col"><img src="https://images.pexels.com/photos/16691476/pexels-photo-16691476.jpeg"  class="img-fluid" alt=""><button type="button" class="btn text-danger btn-outline-white mt-2">Europe</button></div>
+      <div class="col"><img src="https://images.pexels.com/photos/13895386/pexels-photo-13895386.jpeg"  class="img-fluid" alt=""><button type="button" class="btn text-danger mt-2">South America</button></div>
+      <div class="col"><img src="https://images.pexels.com/photos/13219544/pexels-photo-13219544.jpeg"    class="img-fluid" alt=""><button type="button" class="btn text-danger mt-2">Mexico</button></div>
+      <div class="col"><img src="https://images.pexels.com/photos/15710310/pexels-photo-15710310.jpeg"  class="img-fluid" alt=""><button type="button" class="btn text-danger mt-2">Asia</button></div>
+    </div>
+  </section>
+  <section class="hey mt-3">
+    <div class="row row-cols-2">
+      <div class="col"><img src="https://images.pexels.com/photos/16691477/pexels-photo-16691477.jpeg"height="600px" width="800px" alt=""></div>
+      <div class="col text-center mt-5"><h2 class="text-white italy">Dreaming of <U>Italy?</U></h2>
+      <p class="text-center mx-5 p-5 text-white para" >Lose yourself in la dolce vita with our personally curated guides to Italy’s most beautiful places, secret corners, and classic experiences.
+
+</p><button type="button" class="btn btn-primary">THE GUIDES</button></div>
+    </div>
+  </section>
+  <section class="">
+<h3 class="text-center mt-3"><mark>The Latest.</mark></h3>
+<div class="row row-cols-4 mx-2 mt-3">
+  <div class="col "><img src="https://images.pexels.com/photos/19749950/pexels-photo-19749950.jpeg" height="400px" width="250px" class="img-fluid " alt=""><div><p>Visiting ST.Peter's Basalica <br>Everything you need to know </p></div></div>
+  <div class="col"><img src="https://images.pexels.com/photos/15036728/pexels-photo-15036728.jpeg"height="400px"width="300px"class="img-fluid" alt=""><div><p>A Santa Catalina In Panama city</p></div></div>
+  <div class="col"><img src="https://images.pexels.com/photos/15748451/pexels-photo-15748451.jpeg" height="450px"  width="300px" alt=""><div><p>Panama city</p></div></div>
+  <div class="col"><img src="https://images.pexels.com/photos/1587097/pexels-photo-1587097.jpeg" height="450px" width="300px" alt="" ><div><p>13 wonderful things to do in Panama city</p></div></div>
+</div>
+
+  </section>
+  <section class="rounded-circle">
+    <!-- <div class="container-fluid"><img src=">https://www.visitgreece.gr/images/1743x752/jpg/files/s_1053298172_koufonisi-pori_1743x752.jpg" height="700px" width="100%" alt=""
+    </div> --><div class="position-relative text-center">
+  <img src="https://www.visitgreece.gr/images/1743x752/jpg/files/s_1053298172_koufonisi-pori_1743x752.jpg" height="700px" width="100%" class="img-fluid" alt="Coastal scene">
+   <div class="position-absolute bottom-0 start-0 p-4 text-white" style="text-shadow: 0 2px 4px rgba(0,0,0,0.6);">
+    <h1 class="display-5 fw-bold">The Greek Island of Koufonisia</h1>
+    <a href="#" class="text-white text-decoration-none border-bottom border-white fs-5">
+      read <span class="ms-2">&#10227;</span>
+    </a>
+  </div>
+  </div>
+  <div class="row row-cols-3  mt-5" >
+    <div class="col"><h2 class="position-relative top-50 start-50 "><mark>Central America:</mark></h2></div>
+    <div class="col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjDu-v4akQGuhIA7YmqtICBvd_yQBqOMZpTg&s" width="300px" alt=""><div><p>Diving in Utilia gives new experience</p></div></div>
+    <div class="col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPoYNedGcpLFzMNo50Wz-qahuFnCDHreC0Iw&s" width="300px" alt=""><div><p>The volcanoes are awesome</p></div></div>
+  </div>
+  <div class="row row-cols-3 mt-5">
+    <div class="col"></div>
+    <div class="col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ_2oII-AssPFNOvcLQ6ecJ6ZWQlUbKU3j8w&s" width="300px" alt=""><div><p>The beautiful landscapes </p></div></div>
+    <div class="col"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThi4hCGPGNX_8uEC7wvd_QKoEUmU1I_wNjCg&s" width="300px" height="200px" alt=""><div><p>Experice the next</p></div></div>
+  </div>
+
+  </section>
+  <section class="text-center m-5"><h2><Mark>Follow us on instagram</Mark></h2>
+  <div class="row row-cols-5 m-3">
+    <div class="col"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" height="300px" width="200px" alt=""></div>
+    <div class="col"><img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" height="300px" width="200px" alt=""></div>
+    <div class="col"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" height="300px" width="200px" alt=""></div>
+    <div class="col"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" height="300px"width="200px" alt=""></div>
+    <div class="col"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" height="300px" width="200px" alt=""></div>
+  </div></section>
+  <!-- Footer -->
+<footer class="bg-body-tertiary text-center">
+  <!-- Grid container -->
+  <div class="container p-4">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
+
+      <!-- Github -->
+      <a data-mdb-ripple-init class="btn btn-outline btn-floating m-1" href="#!" role="button"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Section: Form -->
+    <section class="">
+      <form action="">
+        <!--Grid row-->
+        <div class="row d-flex justify-content-center">
+          <!--Grid column-->
+          <div class="col-auto">
+            <p class="pt-2">
+              <strong>Sign up for our newsletter</strong>
+            </p>
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-md-5 col-12">
+            <!-- Email input -->
+            <div data-mdb-input-init class="form-outline mb-4">
+              <input type="email" id="form5Example24" class="form-control" />
+              <label class="form-label" for="form5Example24">Email address</label>
+            </div>
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-auto">
+            <!-- Submit button -->
+            <button data-mdb-ripple-init type="submit" class="btn btn-outline mb-4">
+              Subscribe
+            </button>
+          </div>
+          <!--Grid column-->
+        </div>
+        <!--Grid row-->
+      </form>
+    </section>
+    <!-- Section: Form -->
+
+    <!-- Section: Text -->
+    <section class="mb-4">
+      <p> . 
+Along the dusty roads promotes new experience 
+It promotes sustainable and responsible travel for the curious modern day explorer, and is 100% independent.
+      </p>
+    </section>
+    <!-- Section: Text -->
+
+    <!-- Section: Links -->
+    <section class="">
+      <!--Grid row-->
+      
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-center">
+          <h5 class="text-uppercase">Destinations</h5>
+
+          <ul class="list-unstyled mb-0 ">
+            <li>
+              <a class="text-body text-decoration-none" href="#!">Colombia</a>
+            </li>
+            <li>
+              <a class="text-body text-decoration-none" href="#!">Italy</a>
+            </li>
+            <li>
+              <a class="text-body text-decoration-none" href="#!">Jordan</a>
+            </li>
+            <li>
+              <a class="text-body text-decoration-none" href="#!"><h2>Everywhere</h2></a>
+            </li>
+          </ul>
+        </div>
+        <!--Grid column-->
+
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">susty.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+</body>
+</html>

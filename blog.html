@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <style>
+    /* Smooth zoom effect on hover */
+.card img {
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Optional: shadow lift on hover */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Overlay text effect (optional) */
+.card-img-overlay {
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card:hover .card-img-overlay {
+  opacity: 1;
+}
+
+  </style>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+  <a class="navbar-brand" href="index.html">Along The Dusty Roads</a>
+  <div class="collapse navbar-collapse">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+      <li class="nav-item"><a class="nav-link" href="destinations.html">Places</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Blog Section -->
+<section class="container py-5">
+  <h2 class="mb-4">Travel Blog</h2>
+  <div class="row">
+
+    <!-- Blog Post 1 -->
+    <div class="col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="https://lp-cms-production.imgix.net/2021-01/GettyRF_450207051.jpg?auto=compress&format=auto&fit=crop&q=50&w=1200&h=800" class="card-img-top" alt="Adventure">
+        <div class="card-body">
+          <h5 class="card-title">Hiking the Himalayas</h5>
+          <p class="card-text"><small class="text-muted">By Angel • Dec 10, 2025</small></p>
+          <p class="card-text">Experience breathtaking views and cultural encounters on this epic trek...</p>
+          <a href="blog-post.html" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Post 2 -->
+    <div class="col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="https://images.squarespace-cdn.com/content/v1/62f1cb15a2cb083186ccd6d1/c5a78eb5-b290-44b0-85e9-023aceaed542/FCBA1D47-D5E2-428D-AD5C-DBB3908F5345-17761-00000CFC7BA1ED54.jpg" class="card-img-top" alt="Street Food">
+        <div class="card-body">
+          <h5 class="card-title">Street Food Adventures in Bangkok</h5>
+          <p class="card-text"><small class="text-muted">By Angel • Dec 12, 2025</small></p>
+          <p class="card-text">Discover the vibrant flavors of Bangkok’s night markets and hidden food stalls...</p>
+          <a href="blog-post2.html" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Places Section -->
+<section class="py-5 bg-light" id="places">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Explore Places</h2>
+      <p class="text-muted">Discover breathtaking destinations around the world</p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Paris -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://media.istockphoto.com/id/635758088/photo/sunrise-at-the-eiffel-tower-in-paris-along-the-seine.jpg?s=612x612&w=0&k=20&c=rdy3aU1CDyh66mPyR5AAc1yJ0yEameR_v2vOXp2uuMM=" class="card-img-top" alt="Paris">
+          <div class="card-body">
+            <h5 class="card-title">Paris, France</h5>
+            <p class="card-text">Romantic city of lights, home to the Eiffel Tower and Louvre Museum.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tokyo -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://img.goodfon.com/original/2047x1365/c/ac/tokyo-tower-tokyo-japan-tokio-iaponiia-nochnoi-gorod-telebas.jpg" class="card-img-top" alt="Tokyo">
+          <div class="card-body">
+            <h5 class="card-title">Tokyo, Japan</h5>
+            <p class="card-text">A vibrant mix of tradition and modernity, from temples to neon-lit streets.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Santorini -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://plus.unsplash.com/premium_photo-1661964149725-fbf14eabd38c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2FudG9yaW5pfGVufDB8fDB8fHww" class="card-img-top" alt="Santorini">
+          <div class="card-body">
+            <h5 class="card-title">Santorini, Greece</h5>
+            <p class="card-text">Famous for whitewashed houses, blue domes, and stunning caldera views.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Banff -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://media.istockphoto.com/id/1408749014/photo/sunrise-clouds-over-a-mountain-road-through-the-town-of-banff.jpg?s=612x612&w=0&k=20&c=58-GDBLM6hvbq-qXbFsilmcJUj5KYqf2hzGopXW8CL4=" class="card-img-top" alt="Banff">
+          <div class="card-body">
+            <h5 class="card-title">Banff, Canada</h5>
+            <p class="card-text">Turquoise lakes and majestic Rocky Mountains, perfect for adventure seekers.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cairo -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://media.cntraveler.com/photos/655cdf1d2d09a7e0b27741b5/16:9/w_2560%2Cc_limit/Cairo%2520Egypt_GettyImages-1370918272.jpg" class="card-img-top" alt="Cairo">
+          <div class="card-body">
+            <h5 class="card-title">Cairo, Egypt</h5>
+            <p class="card-text">Gateway to the Pyramids of Giza and rich ancient history along the Nile.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Machu Picchu -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKcntlnFMzTNk7Jl9HStjw82ByHy-opUvfPQ&s" class="card-img-top" alt="Machu Picchu">
+          <div class="card-body">
+            <h5 class="card-title">Machu Picchu, Peru</h5>
+            <p class="card-text">Iconic Incan citadel nestled high in the Andes, shrouded in mist and mystery.</p>
+          </div>
+        </div>
+      </div>
+<!-- Bali -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/475519262/photo/ulun-danu-bratan-temple-in-bali-indonesia.jpg?s=612x612&w=0&k=20&c=lpbLbjX7CA2GPP0grclUyAqsQCvWQ5FMF8D8RsQ_jmc=" class="card-img-top" alt="Bali">
+    <div class="card-body">
+      <h5 class="card-title">Bali, Indonesia</h5>
+      <p class="card-text">A tropical paradise with lush rice terraces, temples, and golden beaches.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Dubai -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://t3.ftcdn.net/jpg/06/24/41/88/360_F_624418872_9XACEsorYgsG4Y3lcaukhwnjG6vAvcfR.jpg" class="card-img-top" alt="Dubai">
+    <div class="card-body">
+      <h5 class="card-title">Dubai, UAE</h5>
+      <p class="card-text">Modern skyscrapers, desert adventures, and luxury shopping experiences.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Sydney -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://www.shutterstock.com/image-photo/sydney-harbour-opera-house-cityscape-600nw-2495680553.jpg" class="card-img-top" alt="Sydney">
+    <div class="card-body">
+      <h5 class="card-title">Sydney, Australia</h5>
+      <p class="card-text">Iconic Opera House, Harbour Bridge, and stunning coastal beaches.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Serengeti -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plus.unsplash.com/premium_photo-1664302700221-bd1549347986?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2VyZW5nZXRpfGVufDB8fDB8fHww" class="card-img-top" alt="Serengeti">
+    <div class="card-body">
+      <h5 class="card-title">Serengeti, Tanzania</h5>
+      <p class="card-text">World-famous safari destination with the Great Migration and Big Five wildlife.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Kyoto -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://static.gltjp.com/glt/data/article/21000/20205/20230703_160551_f036a4c1_w1920.webp" class="card-img-top" alt="Kyoto">
+    <div class="card-body">
+      <h5 class="card-title">Kyoto, Japan</h5>
+      <p class="card-text">Historic temples, geisha districts, and the iconic red torii gates of Fushimi Inari.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Petra -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Urn_Tomb%2C_Petra_01.jpg/1200px-Urn_Tomb%2C_Petra_01.jpg" class="card-img-top" alt="Petra">
+    <div class="card-body">
+      <h5 class="card-title">Petra, Jordan</h5>
+      <p class="card-text">Ancient rock-cut city known as the Rose City, with its iconic Treasury facade.</p>
+    </div>
+  </div>
+</div>
+<!-- New York City -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/1454217037/photo/statue-of-liberty-and-new-york-city-skyline-with-manhattan-financial-district-world-trade.jpg?s=612x612&w=0&k=20&c=6V54_qVlDfo59GLEdY2W8DOjLbbHTJ9y4AnJ58a3cis=" class="card-img-top" alt="New York City">
+    <div class="card-body">
+      <h5 class="card-title">New York City, USA</h5>
+      <p class="card-text">The city that never sleeps, with Times Square, Central Park, and Broadway shows.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Maldives -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/1483815217/photo/panoramic-aerial-view-of-a-turquoise-coral-reef-and-lagoon-with-a-tropical-paradise-island.jpg?s=612x612&w=0&k=20&c=US-e-sGfX658QOPITd8A-JOp1K9KKU-vfa902vxzXj8=" class="card-img-top" alt="Maldives">
+    <div class="card-body">
+      <h5 class="card-title">Maldives</h5>
+      <p class="card-text">Crystal-clear waters, overwater villas, and world-class diving spots.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Swiss Alps -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://images.unsplash.com/photo-1521292270410-a8c4d716d518?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3dpc3MlMjBhbHBzfGVufDB8fDB8fHww" class="card-img-top" alt="Swiss Alps">
+    <div class="card-body">
+      <h5 class="card-title">Swiss Alps, Switzerland</h5>
+      <p class="card-text">Snowy peaks, scenic train rides, and charming alpine villages.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Istanbul -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/458012057/photo/istanbul-turkey.jpg?s=612x612&w=0&k=20&c=qogAOVvkpfUyqLUMr_XJQyq-HkACXyYUSZbKhBlPrxo=" class="card-img-top" alt="Istanbul">
+    <div class="card-body">
+      <h5 class="card-title">Istanbul, Turkey</h5>
+      <p class="card-text">Where East meets West, with Hagia Sophia, bazaars, and Bosphorus views.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Amazon Rainforest -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReMTrjxB64OZqz8M-Fie6jPWoH3Mb37J4bpA&s" class="card-img-top" alt="Amazon Rainforest">
+    <div class="card-body">
+      <h5 class="card-title">Amazon Rainforest, Brazil</h5>
+      <p class="card-text">The lungs of the Earth, full of biodiversity and river adventures.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Hallstatt -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.istockphoto.com/id/498842526/photo/sunrise-in-hallstatt-mountain-village-with-hallstatter-see-in-fall.jpg?s=612x612&w=0&k=20&c=85NkuoK5VOxXFo9-pB-TDtxHAeZNgwJm4MX2LrpFC6Q=" class="card-img-top" alt="Hallstatt">
+    <div class="card-body">
+      <h5 class="card-title">Hallstatt, Austria</h5>
+      <p class="card-text">A picturesque lakeside village surrounded by mountains and charm.</p>
+    </div>
+  </div>
+</div>
+<!-- Rio de Janeiro -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://www.farejaviagens.com.br/wp-content/uploads/2024/06/Corcovado-Rio-de-Janeiro-1.jpeg" class="card-img-top" alt="Rio de Janeiro">
+    <div class="card-body">
+      <h5 class="card-title">Rio de Janeiro, Brazil</h5>
+      <p class="card-text">Home to Christ the Redeemer, Copacabana Beach, and vibrant Carnival celebrations.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Barcelona -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6bVziWSBfzvexxBucs9S-diSrmdaI_vZZcg&s" class="card-img-top" alt="Barcelona">
+    <div class="card-body">
+      <h5 class="card-title">Barcelona, Spain</h5>
+      <p class="card-text">Gaudí’s masterpieces, Mediterranean beaches, and lively tapas culture.</p>
+    </div>
+  </div>
+</div>
+
+<!-- London -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIvorljoerxcehlYLafth_FaJdWDg2WRL_A&s" class="card-img-top" alt="London">
+    <div class="card-body">
+      <h5 class="card-title">London, UK</h5>
+      <p class="card-text">Big Ben, Buckingham Palace, and a mix of history with modern city life.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Phuket -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://plus.unsplash.com/premium_photo-1661962958462-9e52fda9954d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGh1a2V0JTIwYmVhY2h8ZW58MHx8MHx8fDA%3D" class="card-img-top" alt="Phuket">
+    <div class="card-body">
+      <h5 class="card-title">Phuket, Thailand</h5>
+      <p class="card-text">Golden beaches, island hopping, and vibrant nightlife by the Andaman Sea.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Great Wall of China -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHOyd5ArHW8GHkO4jA7XanNvWRDvOOSlS3HQ&s" class="card-img-top" alt="Great Wall of China">
+    <div class="card-body">
+      <h5 class="card-title">Great Wall of China</h5>
+      <p class="card-text">An ancient wonder stretching across mountains and valleys, rich in history.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Venice -->
+<div class="col-md-4 col-sm-6">
+  <div class="card h-100 shadow-sm">
+    <img src="https://media.cntraveler.com/photos/6893ab6e02d1c64a8cb1e10b/4:3/w_2664,h_1998,c_limit/080625-ESP-Venice-Biennale-Lede-GettyImages-2202883461.jpg" class="card-img-top" alt="Venice">
+    <div class="card-body">
+      <h5 class="card-title">Venice, Italy</h5>
+      <p class="card-text">Romantic canals, gondola rides, and Renaissance architecture in a floating city.</p>
+    </div>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
